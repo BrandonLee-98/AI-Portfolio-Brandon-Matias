@@ -23,6 +23,18 @@ I enjoy taking what I learn in the classroom and applying it to real-world proje
 
 *This repository serves as a central hub for my academic projects at HCC. Each link below leads to a specific repository where I share my code and what I learned during the process.*
 
+#### 🧠 [Deep Learning: Neural Architectures & Generative AI](https://github.com/BrandonLee-98/ITAI-2376-Deep-Learning)
+
+**What's Inside:**
+* **Conditional Diffusion Image Generator (Midterm):** Built a PyTorch U-Net diffusion model (`1.6M` trainable parameters) trained on Fashion-MNIST (`28x28` grayscale, 10 clothing classes) with sinusoidal timestep embeddings and class conditioning to synthesize images from Gaussian noise over 100 reverse denoising steps. Implemented the forward noise schedule, reverse denoising loop, and bicubic-interpolated noise progression visualizations.
+* **CNN Image Classifier — *The CNN Eagle*:** Trained and deployed an interactive binary image classification model ([Live Teachable Machine Demo](https://teachablemachine.withgoogle.com/models/-4NXx_mH6/)) to distinguish *Eagle* vs. *Non-Eagle* imagery (`50` epochs, batch size `16`, learning rate `0.001`), demonstrating convolutional feature extraction, pooling, backpropagation, and real-world applications in medical imaging and autonomous driving.
+* **Capstone Application — *ScamGuard AI*:** Engineered an accessible Streamlit and LangChain tool-calling agent (`gpt-4o-mini`) for senior fraud protection, integrating regex PII guardrails, intent routing, a 4-tier weighted risk scoring engine, live FTC/AARP threat search (Tavily API with offline JSON fallback), and adaptive practice simulations.
+
+**Technical Stack:**
+* **Deep Learning & Modeling:** PyTorch, Torchvision, Einops, U-Net Diffusion Architectures, Convolutional Neural Networks (CNNs), Google Teachable Machine.
+* **Agentic & App Frameworks:** LangChain (`AgentExecutor`), OpenAI API (`gpt-4o-mini`), Tavily Search API, Streamlit, Matplotlib.
+---
+
 #### 📰 [Natural Language Processing Collection](https://github.com/BrandonLee-98/Brandon-Matias-NLP-ITAI2373)
 
 **What's Inside:**
