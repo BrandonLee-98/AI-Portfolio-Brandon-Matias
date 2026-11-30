@@ -47,18 +47,20 @@ I enjoy taking what I learn in the classroom and applying it to real-world proje
 * **Deep Learning & Modeling:** PyTorch, Torchvision, Einops, U-Net Diffusion Architectures, Convolutional Neural Networks (CNNs), Google Teachable Machine.
 * **Agentic & App Frameworks:** LangChain (`AgentExecutor`), OpenAI API (`gpt-4o-mini`), Tavily Search API, Streamlit, Matplotlib.
 ---
-#### 🛡️ [Data Science for AI: Interactive Scam Detection Companion (SilverShield AI)](https://github.com/BrandonLee-98/ITAI-2377-Data-Science)
+
+#### 🛡️ [Data Science for AI: Interactive Scam Detection Companion (*SilverShield AI*)](https://github.com/BrandonLee-98/ITAI-2377-Data-Science)
 
 **What's Inside:**
-* **Production Application — *ZipCost*:** Built and deployed an end-to-end living expense estimation platform ([Final App Repository](https://github.com/BrandonLee-98/living-expense-capstone) | [Live Streamlit App](https://living-expense-capstone.streamlit.app)) covering **279 canonical ZIP codes** across Harris, Fort Bend, and Galveston counties to expose hidden non-mortgage carrying costs (groceries, utilities, HOA dues, MUD water taxes, and mandatory TWIA coastal windstorm surcharges).
-* **Multi-Target Predictive Modeling & Clustering:** Engineered a reproducible ETL pipeline consolidating HUD-USPS crosswalks, USDA food tiers, BLS Houston CPI, EIA/TDU utility tariffs, FEMA NFIP flood claims, and Census growth metrics into an indexed SQLite feature store (`living_costs.db`). Segmented ZIP codes via validated $k=4$ clustering (`Silhouette = 0.6670`) and trained a multi-output `XGBoost` regressor predicting five monthly expense targets simultaneously (`$0.30/mo` CV MAE).
-* **Spatial Arbitrage & Generative AI Reporting:** Developed a Haversine spatial proximity engine that identifies lower-cost neighboring ZIP codes just miles away, paired with SHAP explainability, 5-year inflation projections, and an OpenAI (`gpt-4o-mini`) + ReportLab executive PDF briefing generator.
-* **Full Lifecycle Documentation:** Houses all semester deliverables—including raw/DVC-tracked datasets, exploratory Jupyter notebooks, weekly phase documentation, slide decks, and recorded video demos.
+* **Final Project — *SilverShield AI*:** Built a Retrieval-Augmented Generation (RAG) and ReAct-based interactive learning companion designed to help elderly users recognize and avoid modern financial fraud, AI voice cloning, and phishing scams.
+* **Data Preprocessing & Feature Engineering Pipeline:** Engineered an automated Python data pipeline featuring local Regex PII scrubbing (100% redaction of SSNs and credit card numbers prior to LLM transmission), BeautifulSoup HTML sanitization, root-domain URL extraction, and `[HIGH URGENCY]` social-engineering keyword tagging.
+* **Grounded RAG & Adaptive Training:** Indexed verified FTC Scam Alerts and AARP Fraud Watch registries into an in-memory `FAISS` vector store (`95%+` retrieval accuracy, `<4.0s` latency) paired with an in-app simulated scam trainer that dynamically adjusts scenario difficulty based on user pass/fail performance.
+* **Safety & Ethical Guardrails:** Implemented deterministic output framing, emergency escalation fallbacks (routing compromised users directly to FTC and bank hotlines), and continuous console logging for prompt refinement.
 
 **Technical Stack:**
-* **Machine Learning & XAI:** Python, XGBoost (`MultiOutputRegressor`), Scikit-Learn (`ColumnTransformer`, K-Means), SHAP, Pandas, NumPy, DVC.
-* **Application, Spatial & GenAI:** Streamlit, SQLite, Altair, OpenAI API (`gpt-4o-mini`), ReportLab, Haversine Spatial Math.
+* **Data Engineering & Vector Search:** Python 3.10, FAISS (Facebook AI Similarity Search), Regex, BeautifulSoup, Pandas.
+* **Agentic & GenAI Frameworks:** LangChain (ReAct Orchestrator), Google Gemini API, RAG Architecture.
 ---
+
 #### 📰 [Natural Language Processing Collection](https://github.com/BrandonLee-98/Brandon-Matias-NLP-ITAI2373)
 
 **What's Inside:**
