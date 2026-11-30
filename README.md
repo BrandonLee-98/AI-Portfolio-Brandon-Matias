@@ -47,7 +47,17 @@ I enjoy taking what I learn in the classroom and applying it to real-world proje
 * **Deep Learning & Modeling:** PyTorch, Torchvision, Einops, U-Net Diffusion Architectures, Convolutional Neural Networks (CNNs), Google Teachable Machine.
 * **Agentic & App Frameworks:** LangChain (`AgentExecutor`), OpenAI API (`gpt-4o-mini`), Tavily Search API, Streamlit, Matplotlib.
 ---
+#### 🤖 [Robot Operating Systems & Platform (*SunFounder PiDog V2*)](https://github.com/BrandonLee-98/ITAI-2374-Robot-Operating-Systems)
 
+**What's Inside:**
+* **Autonomous Hallway Navigation — *WatchDog Patrol*:** Engineered a priority-ordered sensor-fusion patrol system (`pidog_patrol.py`) for a 12-DOF SunFounder PiDog V2 on Raspberry Pi 5, combining OpenCV `5×5` ArUco marker navigation, ultrasonic wall-centering (`75°` head scans), dynamic obstacle bypass (`48 cm` stopping threshold), face-aimed photo alerts, and structured CSV telemetry (`events.csv`) validated across **30 logged hallway runs**.
+* **Interactive Vision & Game AI — *PiDog Cup Game*:** Built an interactive shell-game system where PiDog visually tracks a target ball beneath shuffled cups using `vilib` and OpenCV computer vision, coordinates smooth pan/tilt head tracking, and announces its final guess through choreographed servo gestures, RGB light cues, and audio feedback.
+* **12 Hands-On Robotics Labs:** Completed end-to-end robotics engineering from Raspberry Pi 5 hardware/Robot HAT configuration and $60^{\circ}$ servo calibration through gait/balance refinement, OpenCV face tracking, multi-sensor fusion, speech processing, and local/cloud LLM agent behavior (`Ollama` + `Gemma 3`).
+
+**Technical Stack:**
+* **Robotics & Hardware Control:** Python, SunFounder `pidog`, `robot-hat`, `vilib`, 12-DOF Servo Kinematics, SH3001 IMU, Ultrasonic & Dual-Touch Sensors.
+* **Computer Vision, Edge AI & Telemetry:** OpenCV (ArUco Markers, Haar Cascades, Color/Object Tracking), `Ollama` (`Gemma 3`), Speech Recognition / TTS, CSV Telemetry Analytics.
+---
 #### 🛡️ [Data Science for AI: Interactive Scam Detection Companion (*SilverShield AI*)](https://github.com/BrandonLee-98/ITAI-2377-Data-Science)
 
 **What's Inside:**
