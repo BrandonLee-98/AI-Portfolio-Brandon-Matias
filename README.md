@@ -47,7 +47,18 @@ I enjoy taking what I learn in the classroom and applying it to real-world proje
 * **Deep Learning & Modeling:** PyTorch, Torchvision, Einops, U-Net Diffusion Architectures, Convolutional Neural Networks (CNNs), Google Teachable Machine.
 * **Agentic & App Frameworks:** LangChain (`AgentExecutor`), OpenAI API (`gpt-4o-mini`), Tavily Search API, Streamlit, Matplotlib.
 ---
+#### 🛡️ [Data Science for AI: Interactive Scam Detection Companion (SilverShield AI)](https://github.com/BrandonLee-98/ITAI-2377-Data-Science)
 
+**What's Inside:**
+* **Production Application — *ZipCost*:** Built and deployed an end-to-end living expense estimation platform ([Final App Repository](https://github.com/BrandonLee-98/living-expense-capstone) | [Live Streamlit App](https://living-expense-capstone.streamlit.app)) covering **279 canonical ZIP codes** across Harris, Fort Bend, and Galveston counties to expose hidden non-mortgage carrying costs (groceries, utilities, HOA dues, MUD water taxes, and mandatory TWIA coastal windstorm surcharges).
+* **Multi-Target Predictive Modeling & Clustering:** Engineered a reproducible ETL pipeline consolidating HUD-USPS crosswalks, USDA food tiers, BLS Houston CPI, EIA/TDU utility tariffs, FEMA NFIP flood claims, and Census growth metrics into an indexed SQLite feature store (`living_costs.db`). Segmented ZIP codes via validated $k=4$ clustering (`Silhouette = 0.6670`) and trained a multi-output `XGBoost` regressor predicting five monthly expense targets simultaneously (`$0.30/mo` CV MAE).
+* **Spatial Arbitrage & Generative AI Reporting:** Developed a Haversine spatial proximity engine that identifies lower-cost neighboring ZIP codes just miles away, paired with SHAP explainability, 5-year inflation projections, and an OpenAI (`gpt-4o-mini`) + ReportLab executive PDF briefing generator.
+* **Full Lifecycle Documentation:** Houses all semester deliverables—including raw/DVC-tracked datasets, exploratory Jupyter notebooks, weekly phase documentation, slide decks, and recorded video demos.
+
+**Technical Stack:**
+* **Machine Learning & XAI:** Python, XGBoost (`MultiOutputRegressor`), Scikit-Learn (`ColumnTransformer`, K-Means), SHAP, Pandas, NumPy, DVC.
+* **Application, Spatial & GenAI:** Streamlit, SQLite, Altair, OpenAI API (`gpt-4o-mini`), ReportLab, Haversine Spatial Math.
+---
 #### 📰 [Natural Language Processing Collection](https://github.com/BrandonLee-98/Brandon-Matias-NLP-ITAI2373)
 
 **What's Inside:**
@@ -57,6 +68,7 @@ I enjoy taking what I learn in the classroom and applying it to real-world proje
 * **Techniques:** Hands-on experience with transformer-based models (Hugging Face), cross-lingual analysis workflows, statistical topic clustering, and designing modular, service-oriented system architectures.
 * **Project Goal:** Demonstrating the evolution from foundational text processing scripts to engineering scalable, automated AI applications deployed through interactive web dashboards.
 ---
+
 #### 🌐 [AI Applications: Industry Orchestration](https://github.com/BrandonLee-98/Brandon-Matias-AI-Applications-ITAI2372)
 
 **What's Inside:**
